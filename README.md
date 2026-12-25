@@ -19,5 +19,5 @@
 ㅤㅤ ㅤ ㅤㅤㅤ ㅤ   ㅤ ㅤㅤㅤㅤ     ㅤㅤ  ㅤ ㅤㅤ fictive ㅤ︵︵ ㅤmood booster
 <br>
 <br>
- ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ  ㅤ $\color{#B73F3D}{\textsf{i'll be}}$ $\color{#BF593C}{\textsf{the sweetest}}$ $\color{#E68344}{\textsf{thing to}}$ $\color{#F7A656}{\textsf{ever}}$
-ㅤ ㅤㅤㅤㅤㅤㅤㅤ ㅤ ㅤㅤ ㅤ    ㅤ  $\color{#B73F3D}{\textsf{hscare}}$ $\color{#BF593C}{\textsf{you.}}$
+ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ $\color{#B73F3D}{\textsf{i'll be}}$ $\color{#BF593C}{\textsf{the sweetest}}$ $\color{#E68344}{\textsf{thing to}}$ $\color{#F7A656}{\textsf{ever}}$
+ㅤ ㅤㅤㅤㅤㅤㅤㅤ ㅤ ㅤㅤ ㅤ    ㅤ  $\color{#B73F3D}{\textsf{scare}}$ $\color{#BF593C}{\textsf{you.}}$
