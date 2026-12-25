@@ -14,4 +14,4 @@
 ㅤ ㅤㅤㅤㅤㅤㅤㅤ ㅤ ㅤ ㅤ ㅤ ㅤ   ㅤ ㅤㅤ ㅤ ㅤ  ㅤ ㅤ $\color{#B73F3D}{\textsf{honey,}}$ $\color{#BF593C}{\textsf{i}}$ $\color{#E68344}{\textsf{dare}}$ $\color{#F7A656}{\textsf{you!}}$
 <br>
 <br>
-ㅤㅤ ㅤ ㅤㅤㅤ ㅤ ㅤㅤㅤ ㅤ ㅤscar ㅤ︵︵ ㅤhe / him
+ㅤㅤ ㅤ ㅤㅤㅤ ㅤ ㅤㅤㅤㅤㅤㅤ ㅤ ㅤscar ㅤ︵︵ ㅤhe / him
